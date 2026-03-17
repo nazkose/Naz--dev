@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naz Köse - Ödev Portfolyosu</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #fff5f8;
+            color: #4a4a4a;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #ffb7c5;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+            border-bottom: 5px solid #ff9aa2;
+        }
+        .container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            margin-bottom: 20px;
+        }
+        h1 { margin: 10px 0; font-size: 2.5em; }
+        .student-info { font-size: 1.2em; opacity: 0.9; }
+        .homework-list { list-style: none; padding: 0; }
+        .homework-item {
+            background: #fdfdfd;
+            border-left: 5px solid #b5ead7;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 5px;
+            display: flex;
+            justify-content: space-between;
+        }
+        .add-form input, .add-form textarea {
+            width: 100%;
+            padding: 10px;
+            margin: 5px 0;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+        button {
+            background-color: #97daff;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 20px;
+            color: white;
+            cursor: pointer;
+            font-weight: bold;
+        }
+        button:hover { background-color: #81c9f0; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>✨ Naz Köse ✨</h1>
+    <div class="student-info">Okul No: [2411203004]</div>
+    <p>Ödev Takip ve Sunum Portfolyosu</p>
+</header>
+
+<div class="container">
+    <div class="card">
+        <h3>📚 Ödevlerim</h3>
+        <ul class="homework-list">
+            <li class="homework-item">
+                <span>Matematik - Sayılar Projesi</span>
+                <small>17 Mart 2026</small>
+            </li>
+            <li class="homework-item">
+                <span>Fen Bilimleri - Bitki Deneyi</span>
+                <small>10 Mart 2026</small>
+            </li>
+        </ul>
+    </div>
+
+    <div class="card add-form">
+        <h3>➕ Yeni Ödev Ekle</h3>
+        <input type="text" placeholder="Ödev Başlığı">
+        <textarea placeholder="Ödev içeriği veya linki..."></textarea>
+        <button onclick="alert('Ödev kaydedildi! (Bu bir taslaktır)')">Ödevi Sisteme Yükle</button>
+    </div>
+</div>
+
+</body>
+</html>
